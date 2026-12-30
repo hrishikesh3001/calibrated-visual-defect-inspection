@@ -8,3 +8,11 @@ data/raw/
 data/splits/*.csv
 NEU-CLS/
 *.DS_Store
+.venv/
+.env
+__pycache__/
+*.pyc
+data/raw/
+data/splits/
+checkpoints/
+outputs/

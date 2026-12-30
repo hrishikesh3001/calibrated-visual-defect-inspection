@@ -62,7 +62,8 @@ def main():
     y_true = test_labels.numpy()
 
     probs_raw = F.softmax(test_logits, dim=1).numpy()
-    probs_cal = F.softmax(scaler(test_logits.to(device)).cpu(), dim=1).numpy()
+    with torch.no_grad():
+        probs_cal = F.softmax(scaler(test_logits.to(device)).cpu(), dim=1).numpy()
     y_pred = np.argmax(probs_cal, axis=1)
 
     metrics = {
