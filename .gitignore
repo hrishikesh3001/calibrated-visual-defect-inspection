@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+checkpoints/
+outputs/
+data/raw/
+data/splits/*.csv
+NEU-CLS/
+*.DS_Store
